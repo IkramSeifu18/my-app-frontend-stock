@@ -211,7 +211,7 @@ export default function LoginScreen() {
             <Text style={styles.title}>Welcome back</Text>
 
             <Text style={styles.subtitle}>
-              Enter your credentials to access your account
+              Enter your i hate credentials to access your account
             </Text>
           </View>
 
