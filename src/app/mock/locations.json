@@ -1,0 +1,37 @@
+{
+  "locations": [
+    {
+      "id": "b05f6c2d-ac92-402e-8587-a748f997fbeb",
+      "name": "Factory",
+      "type": "Storage Point",
+      "address": "No address provided",
+      "items_stored": 3,
+      "total_units": 22,
+      "total_money": 31100.0
+    },
+    {
+      "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+      "name": "Shop 1",
+      "type": "Storage Point",
+      "address": "No address provided",
+      "items_stored": 3,
+      "total_units": 22,
+      "total_money": 31100.0
+    },
+    {
+      "id": "9f18a4e1-3b70-4c91-9e12-512a88c4d001",
+      "name": "Factory",
+      "type": "Storage Point",
+      "address": "No address provided",
+      "items_stored": 3,
+      "total_units": 22,
+      "total_money": 31100.0
+    }
+  ],
+  "variants_by_location": {
+    "b05f6c2d-ac92-402e-8587-a748f997fbeb": {
+      "message": "variants retrieved successfully",
+      "data": []
+    }
+  }
+}

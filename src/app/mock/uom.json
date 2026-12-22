@@ -1,0 +1,30 @@
+{
+  "message": "units successfully fetched",
+  "data": [
+    {
+      "id": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+      "name": "Piece",
+      "abbreviation": "pcs"
+    },
+    {
+      "id": "1a03456a-e64a-4f2f-8469-025432b28ba2",
+      "name": "Box",
+      "abbreviation": "box"
+    },
+    {
+      "id": "51ecdccb-151b-4d9f-b3cd-e3196c9d1fbc",
+      "name": "Roll",
+      "abbreviation": "roll"
+    },
+    {
+      "id": "4567895f-4528-4fb0-8620-30c514007dd9",
+      "name": "Litre",
+      "abbreviation": "L"
+    },
+    {
+      "id": "e769be1a-b2fb-440c-85f3-67c64f0d29c4",
+      "name": "Batch",
+      "abbreviation": "batch"
+    }
+  ]
+}

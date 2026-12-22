@@ -1,0 +1,160 @@
+{
+  "message": "Stock projection retrieved successfully",
+  "data": [
+    {
+      "id": "028e169c-d713-4f4b-b0d2-04ad3d383647",
+      "variant_batch_map": "algebagnm",
+      "variant": {
+        "id": "028e169c-d713-4f4b-b0d2-04ad3d383647",
+        "name": "algebagnm"
+      },
+      "category": "Cloth",
+      "location": {
+        "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+        "name": "Bethel"
+      },
+      "total_value": 731.5,
+      "base_measurement": {
+        "id": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+        "name": "Piece",
+        "quantity": 7
+      },
+      "bulk_measurement": {
+        "id": "1a03456a-e64a-4f2f-8469-025432b28ba2",
+        "name": "Box",
+        "quantity": 0,
+        "remainder": 7
+      },
+      "with_receipt": false
+    },
+    {
+      "id": "c5d79155-9fab-4747-a467-c367ad6e2cc8",
+      "variant_batch_map": "Buzu ",
+      "variant": {
+        "id": "c5d79155-9fab-4747-a467-c367ad6e2cc8",
+        "name": "Buzu "
+      },
+      "category": "Cloth",
+      "location": {
+        "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+        "name": "Bethel"
+      },
+      "total_value": 1001,
+      "base_measurement": {
+        "id": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+        "name": "Piece",
+        "quantity": 14
+      },
+      "bulk_measurement": {
+        "id": "1a03456a-e64a-4f2f-8469-025432b28ba2",
+        "name": "Box",
+        "quantity": 0,
+        "remainder": 14
+      },
+      "with_receipt": false
+    },
+    {
+      "id": "5afb3eb5-5445-4499-80a7-492f98d72208",
+      "variant_batch_map": "Kieran Middleton",
+      "variant": {
+        "id": "5afb3eb5-5445-4499-80a7-492f98d72208",
+        "name": "Kieran Middleton"
+      },
+      "category": "Cloth",
+      "location": {
+        "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+        "name": "Bethel"
+      },
+      "total_value": 1000,
+      "base_measurement": {
+        "id": "51ecdccb-151b-4d9f-b3cd-e3196c9d1fbc",
+        "name": "Roll",
+        "quantity": 1
+      },
+      "bulk_measurement": {
+        "id": "4567895f-4528-4fb0-8620-30c514007dd9",
+        "name": "Litre",
+        "quantity": 0,
+        "remainder": 1
+      },
+      "with_receipt": false
+    },
+    {
+      "id": "2bd17efd-44c7-40a8-8737-d942b25955d8",
+      "variant_batch_map": "Leather",
+      "variant": {
+        "id": "2bd17efd-44c7-40a8-8737-d942b25955d8",
+        "name": "Leather"
+      },
+      "category": "Cloth",
+      "location": {
+        "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+        "name": "Bethel"
+      },
+      "total_value": 7161070.91,
+      "base_measurement": {
+        "id": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+        "name": "Piece",
+        "quantity": 3231
+      },
+      "bulk_measurement": {
+        "id": "1a03456a-e64a-4f2f-8469-025432b28ba2",
+        "name": "Box",
+        "quantity": 3231
+      },
+      "with_receipt": false
+    },
+    {
+      "id": "f6333163-7958-4e93-9cf4-d1946f7259cd",
+      "variant_batch_map": "Shoes",
+      "variant": {
+        "id": "f6333163-7958-4e93-9cf4-d1946f7259cd",
+        "name": "Shoes"
+      },
+      "category": "Cloth",
+      "location": {
+        "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+        "name": "Bethel"
+      },
+      "total_value": 220000,
+      "base_measurement": {
+        "id": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+        "name": "Piece",
+        "quantity": 200
+      },
+      "bulk_measurement": {
+        "id": "1a03456a-e64a-4f2f-8469-025432b28ba2",
+        "name": "Box",
+        "quantity": 16,
+        "remainder": 8
+      },
+      "with_receipt": false
+    },
+    {
+      "id": "b4d63329-5afb-496c-bf75-7348bc1221f9",
+      "variant_batch_map": "work",
+      "variant": {
+        "id": "b4d63329-5afb-496c-bf75-7348bc1221f9",
+        "name": "work"
+      },
+      "category": "Cloth",
+      "location": {
+        "id": "dd5d2532-8d30-4d64-b623-b5443ad0a268",
+        "name": "Bethel"
+      },
+      "total_value": 1962,
+      "base_measurement": {
+        "id": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+        "name": "Piece",
+        "quantity": 18
+      },
+      "bulk_measurement": {
+        "id": "1a03456a-e64a-4f2f-8469-025432b28ba2",
+        "name": "Box",
+        "quantity": 0,
+        "remainder": 18
+      },
+      "with_receipt": false
+    }
+  ]
+}

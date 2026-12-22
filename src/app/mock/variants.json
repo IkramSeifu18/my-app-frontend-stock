@@ -1,0 +1,128 @@
+{
+  "message": "variants successfully fetched",
+  "data": [
+    {
+      "variant_id": "c5d79155-9fab-4747-a467-c367ad6e2cc8",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Buzu ",
+      "sku": "nw",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [],
+      "conversion_factor": 15,
+      "base_unit": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+      "bulk_unit": "1a03456a-e64a-4f2f-8469-025432b28ba2"
+    },
+    {
+      "variant_id": "028e169c-d713-4f4b-b0d2-04ad3d383647",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "algebagnm",
+      "sku": "alm",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [],
+      "conversion_factor": 10,
+      "base_unit": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+      "bulk_unit": "1a03456a-e64a-4f2f-8469-025432b28ba2"
+    },
+    {
+      "variant_id": "b4d63329-5afb-496c-bf75-7348bc1221f9",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "work",
+      "sku": "woie",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [],
+      "conversion_factor": 19,
+      "base_unit": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+      "bulk_unit": "1a03456a-e64a-4f2f-8469-025432b28ba2"
+    },
+    {
+      "variant_id": "2bd17efd-44c7-40a8-8737-d942b25955d8",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Leather",
+      "sku": "L33",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [],
+      "conversion_factor": 1,
+      "base_unit": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+      "bulk_unit": "1a03456a-e64a-4f2f-8469-025432b28ba2"
+    },
+    {
+      "variant_id": "5afb3eb5-5445-4499-80a7-492f98d72208",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Kieran Middleton",
+      "sku": "Eos similique magna",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [],
+      "conversion_factor": 77,
+      "base_unit": "51ecdccb-151b-4d9f-b3cd-e3196c9d1fbc",
+      "bulk_unit": "4567895f-4528-4fb0-8620-30c514007dd9"
+    },
+    {
+      "variant_id": "9231ce0b-0271-4fb6-a9df-9e0ff53180db",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Yoshi Evans",
+      "sku": "In non fuga Impedit",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [
+        {
+          "attribute_name": "Heidi Norris",
+          "attribute_value": "Veritatis similique "
+        }
+      ],
+      "conversion_factor": 12,
+      "base_unit": "51ecdccb-151b-4d9f-b3cd-e3196c9d1fbc",
+      "bulk_unit": "51ecdccb-151b-4d9f-b3cd-e3196c9d1fbc"
+    },
+    {
+      "variant_id": "f6333163-7958-4e93-9cf4-d1946f7259cd",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Shoes",
+      "sku": "SKU",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [],
+      "conversion_factor": 12,
+      "base_unit": "bd0b678e-60d1-42eb-935f-c412f20cd99b",
+      "bulk_unit": "1a03456a-e64a-4f2f-8469-025432b28ba2"
+    },
+    {
+      "variant_id": "5bd67d2e-4766-457c-bf54-a3d972cddf9d",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Desiree Underwood",
+      "sku": "Ut consequatur Impe",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [
+        {
+          "attribute_name": "Amy Owens",
+          "attribute_value": "Blanditiis magnam in"
+        }
+      ],
+      "conversion_factor": 67,
+      "base_unit": "e769be1a-b2fb-440c-85f3-67c64f0d29c4",
+      "bulk_unit": "e769be1a-b2fb-440c-85f3-67c64f0d29c4"
+    },
+    {
+      "variant_id": "be7254d0-b2f2-46be-827b-e90b880e953f",
+      "organization_id": "536df29e-2a0a-49aa-a39a-3692a359a5b4",
+      "name": "Mariko Beck",
+      "sku": "Distinctio In dolor",
+      "item_id": "207192e3-be09-4871-b272-de6c6840f797",
+      "image_url": null,
+      "attributes": [
+        {
+          "attribute_name": "Xenos Bolton",
+          "attribute_value": "Consectetur nostrud "
+        }
+      ],
+      "conversion_factor": 65,
+      "base_unit": "4567895f-4528-4fb0-8620-30c514007dd9",
+      "bulk_unit": "4567895f-4528-4fb0-8620-30c514007dd9"
+    }
+  ]
+}
